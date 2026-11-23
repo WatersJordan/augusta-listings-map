@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Augusta CSRA Commercial Listings</name>
-  <description>Updated November 09, 2026 | 1550 active listings across 4 companies</description>
+  <description>Updated November 23, 2026 | 1560 active listings across 4 companies</description>
   <Style id="Jordan_Trotter">
     <IconStyle>
       <color>ff0000ff</color>
@@ -48,7 +48,7 @@
     </BalloonStyle>
   </Style>
   <Folder>
-    <name>Jordan Trotter (1018)</name>
+    <name>Jordan Trotter (1024)</name>
     <open>0</open>
     <Placemark>
       <name>0 E Frontage Rd, Aiken, SC  29805</name>
@@ -204,7 +204,7 @@
     </Placemark>
     <Placemark>
       <name>1163 York St NE, Aiken, SC  29801</name>
-      <description><![CDATA[<b>Address:</b> 1163 York St NE, Aiken, SC  29801, Aiken, SC 29801<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Strip Center<br/><b>Size:</b> 7,713 SF<br/><b>Agent:</b> Robert McCrary<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/1163-York-St-NE/">http://www.jordantrotter.com/properties/1163-York-St-NE/</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 1163 York St NE, Aiken, SC  29801, Aiken, SC 29801<br/><b>Type:</b> For Sale<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Strip Center<br/><b>Size:</b> 7,713 SF<br/><b>Agent:</b> Robert McCrary<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/1163-York-St-NE/">http://www.jordantrotter.com/properties/1163-York-St-NE/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-81.7028904,33.5789209,0</coordinates>
@@ -212,7 +212,7 @@
     </Placemark>
     <Placemark>
       <name>1163 York St NE, Aiken, SC  29801</name>
-      <description><![CDATA[<b>Address:</b> 1163 York St NE, Aiken, SC  29801, Aiken, SC 29801<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Strip Center<br/><b>Size:</b> 1,200 - 5,400 SF<br/><b>Agent:</b> Robert McCrary<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/1163-york-st-ne-aiken-lease/">http://www.jordantrotter.com/properties/1163-york-st-ne-aiken-lease/</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 1163 York St NE, Aiken, SC  29801, Aiken, SC 29801<br/><b>Type:</b> For Lease<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Strip Center<br/><b>Size:</b> 1,200 - 5,400 SF<br/><b>Agent:</b> Robert McCrary<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/1163-york-st-ne-aiken-lease/">http://www.jordantrotter.com/properties/1163-york-st-ne-aiken-lease/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-81.7028904,33.5789209,0</coordinates>
@@ -324,7 +324,7 @@
     </Placemark>
     <Placemark>
       <name>3382 Silver Bluff Rd, Aiken, SC  29803</name>
-      <description><![CDATA[<b>Address:</b> 3382 Silver Bluff Rd, Aiken, SC  29803, Aiken, SC 29803<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Other<br/><b>Size:</b> 754 Acres<br/><b>Agent:</b> Wil Kacos<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/3382-silver-bluff-road-aiken-sc/">http://www.jordantrotter.com/properties/3382-silver-bluff-road-aiken-sc/</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 3382 Silver Bluff Rd, Aiken, SC  29803, Aiken, SC 29803<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Other<br/><b>Size:</b> 643 Acres<br/><b>Agent:</b> Wil Kacos<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/3382-silver-bluff-road-aiken-sc/">http://www.jordantrotter.com/properties/3382-silver-bluff-road-aiken-sc/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-81.8153409,33.3921214,0</coordinates>
@@ -651,6 +651,14 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>1051 Broad Street, Augusta, GA  30901</name>
+      <description><![CDATA[<b>Address:</b> 1051 Broad Street, Augusta, GA  30901, Augusta, GA 30901<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Street Retail<br/><b>Size:</b> 28,019 SF<br/><b>Agent:</b> Mason Whatley<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/1051-broad-street-augusta-sale/">http://www.jordantrotter.com/properties/1051-broad-street-augusta-sale/</a>]]></description>
+      <styleUrl>#Jordan_Trotter</styleUrl>
+      <Point>
+        <coordinates>-81.9706552,33.47755280000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>110 Davis Road, Augusta, GA  30907</name>
       <description><![CDATA[<b>Address:</b> 110 Davis Road, Augusta, GA  30907, Augusta, GA 30907<br/><b>Type:</b> For Lease<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Street Retail<br/><b>Size:</b> 1,200 - 5,004 SF<br/><b>Agent:</b> Charlie Davis<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/?propertyId=119807-lease">http://www.jordantrotter.com/properties/?propertyId=119807-lease</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
@@ -864,6 +872,14 @@
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-82.092784,33.483668,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1115 Greene Street, Augusta, GA  30901</name>
+      <description><![CDATA[<b>Address:</b> 1115 Greene Street, Augusta, GA  30901, Augusta, GA 30901<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 3,712 SF<br/><b>Agent:</b> Parker Dye<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/1115-greene-street-augusta-downtown-augusta-office-building-lease/">http://www.jordantrotter.com/properties/1115-greene-street-augusta-downtown-augusta-office-building-lease/</a>]]></description>
+      <styleUrl>#Jordan_Trotter</styleUrl>
+      <Point>
+        <coordinates>-81.97246609999999,33.4757784,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -3116,7 +3132,7 @@
     </Placemark>
     <Placemark>
       <name>3606 Peach Orchard Road, Augusta, GA  30906</name>
-      <description><![CDATA[<b>Address:</b> 3606 Peach Orchard Road, Augusta, GA  30906, Augusta, GA 30906<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 1.63 Acres<br/><b>Agent:</b> Tripp Wilson<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/3606-Peach-Orchard-Road-Augusta-GA/">http://www.jordantrotter.com/properties/3606-Peach-Orchard-Road-Augusta-GA/</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 3606 Peach Orchard Road, Augusta, GA  30906, Augusta, GA 30906<br/><b>Type:</b> For Sale<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 1.63 Acres<br/><b>Agent:</b> Tripp Wilson<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/3606-Peach-Orchard-Road-Augusta-GA/">http://www.jordantrotter.com/properties/3606-Peach-Orchard-Road-Augusta-GA/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-82.031826,33.372073,0</coordinates>
@@ -4219,6 +4235,14 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>840 Broad St, Augusta, GA  30901</name>
+      <description><![CDATA[<b>Address:</b> 840 Broad St, Augusta, GA  30901, Augusta, GA 30901<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Street Retail<br/><b>Size:</b> 11,176 SF<br/><b>Agent:</b> Mason Whatley<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/840-broad-st-augusta-sale/">http://www.jordantrotter.com/properties/840-broad-st-augusta-sale/</a>]]></description>
+      <styleUrl>#Jordan_Trotter</styleUrl>
+      <Point>
+        <coordinates>-81.966827,33.475093,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>840 Broad Street, Augusta, GA  30901</name>
       <description><![CDATA[<b>Address:</b> 840 Broad Street, Augusta, GA  30901, Augusta, GA 30901<br/><b>Type:</b> For Lease<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Office/Retail<br/><b>Size:</b> 11,176 SF<br/><b>Agent:</b> Mason Whatley<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/?propertyId=664303-lease">http://www.jordantrotter.com/properties/?propertyId=664303-lease</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
@@ -4296,6 +4320,14 @@
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-82.0531589,33.516356,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>922 Ellis St, Augusta, GA  30901</name>
+      <description><![CDATA[<b>Address:</b> 922 Ellis St, Augusta, GA  30901, Augusta, GA 30901<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 52,448 SF<br/><b>Agent:</b> Mason Whatley<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/922-ellis-st-augusta-sale/">http://www.jordantrotter.com/properties/922-ellis-st-augusta-sale/</a>]]></description>
+      <styleUrl>#Jordan_Trotter</styleUrl>
+      <Point>
+        <coordinates>-81.9689729,33.4752497,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -7219,6 +7251,14 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>11053 Atomic Rd, North Augusta, SC  29841</name>
+      <description><![CDATA[<b>Address:</b> 11053 Atomic Rd, North Augusta, SC  29841, North Augusta, SC 29841<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Industrial Outdoor Storage<br/><b>Size:</b> 6,000 SF<br/><b>Agent:</b> Robert McCrary<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/11053-atomic-rd-north-augusta-lease/">http://www.jordantrotter.com/properties/11053-atomic-rd-north-augusta-lease/</a>]]></description>
+      <styleUrl>#Jordan_Trotter</styleUrl>
+      <Point>
+        <coordinates>-81.92755799999999,33.492953,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>11147 Atomic Road, North Augusta, SC  29841</name>
       <description><![CDATA[<b>Address:</b> 11147 Atomic Road, North Augusta, SC  29841, North Augusta, SC 29841<br/><b>Type:</b> For Lease<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Other<br/><b>Size:</b> 1.02 Acres<br/><b>Agent:</b> Robert McCrary<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/?propertyId=1540314-lease">http://www.jordantrotter.com/properties/?propertyId=1540314-lease</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
@@ -7536,6 +7576,14 @@
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-81.9603856,33.4951073,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>505 Railroad Avenue, North Augusta, SC  29841</name>
+      <description><![CDATA[<b>Address:</b> 505 Railroad Avenue, North Augusta, SC  29841, North Augusta, SC 29841<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Street Retail<br/><b>Size:</b> 5,139 SF<br/><b>Agent:</b> Liam Welch<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/505-railroad-avenue-north-augusta-sale/">http://www.jordantrotter.com/properties/505-railroad-avenue-north-augusta-sale/</a>]]></description>
+      <styleUrl>#Jordan_Trotter</styleUrl>
+      <Point>
+        <coordinates>-81.9820333,33.4880054,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -8196,7 +8244,7 @@
     </Placemark>
   </Folder>
   <Folder>
-    <name>Meybohm (374)</name>
+    <name>Meybohm (378)</name>
     <open>0</open>
     <Placemark>
       <name>00 Columbia Hwy</name>
@@ -8376,7 +8424,7 @@
     </Placemark>
     <Placemark>
       <name>124 Laurens St NW</name>
-      <description><![CDATA[<b>Address:</b> 124 Laurens St NW, Aiken, SC 29801<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 1,786 SF<br/><b>Agent:</b> Curt Hanna<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/124-laurens-st-nw">https://meybohmcre.com/property/124-laurens-st-nw</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 124 Laurens St NW, Aiken, SC 29801<br/><b>Type:</b> For Lease<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 1,786 SF<br/><b>Agent:</b> Curt Hanna<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/124-laurens-st-nw">https://meybohmcre.com/property/124-laurens-st-nw</a>]]></description>
       <styleUrl>#Meybohm</styleUrl>
       <Point>
         <coordinates>-81.72166779999999,33.5624214,0</coordinates>
@@ -8704,7 +8752,7 @@
     </Placemark>
     <Placemark>
       <name>2744 Columbia Hwy N</name>
-      <description><![CDATA[<b>Address:</b> 2744 Columbia Hwy N, Aiken, SC 29805<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Multifamily<br/><b>Size:</b> 512 SF<br/><b>Price:</b> $1,400,000<br/><b>Agent:</b> Curt Hanna<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/2744-columbia-hwy-n">https://meybohmcre.com/property/2744-columbia-hwy-n</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 2744 Columbia Hwy N, Aiken, SC 29805<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Multifamily<br/><b>Size:</b> 512 SF<br/><b>Price:</b> $2,261,000<br/><b>Agent:</b> Curt Hanna<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/2744-columbia-hwy-n">https://meybohmcre.com/property/2744-columbia-hwy-n</a>]]></description>
       <styleUrl>#Meybohm</styleUrl>
       <Point>
         <coordinates>-81.67438899999999,33.67146900000001,0</coordinates>
@@ -9088,7 +9136,7 @@
     </Placemark>
     <Placemark>
       <name>Starling Ct</name>
-      <description><![CDATA[<b>Address:</b> Starling Ct, Aiken, SC 29805<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Multifamily<br/><b>Size:</b> 816 SF<br/><b>Price:</b> $60,000<br/><b>Agent:</b> Curt Hanna<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/starling-ct">https://meybohmcre.com/property/starling-ct</a>]]></description>
+      <description><![CDATA[<b>Address:</b> Starling Ct, Aiken, SC 29805<br/><b>Type:</b> For Sale<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Multifamily<br/><b>Size:</b> 816 SF<br/><b>Price:</b> $60,000<br/><b>Agent:</b> Curt Hanna<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/starling-ct">https://meybohmcre.com/property/starling-ct</a>]]></description>
       <styleUrl>#Meybohm</styleUrl>
       <Point>
         <coordinates>-81.6727739,33.678067,0</coordinates>
@@ -9807,6 +9855,14 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>2417 Doug Barnard Pkwy</name>
+      <description><![CDATA[<b>Address:</b> 2417 Doug Barnard Pkwy, Augusta, GA 30906<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Multifamily<br/><b>Price:</b> $739,000<br/><b>Agent:</b> Danielle Meikrantz<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/2417-doug-barnard-pkwy">https://meybohmcre.com/property/2417-doug-barnard-pkwy</a>]]></description>
+      <styleUrl>#Meybohm</styleUrl>
+      <Point>
+        <coordinates>-81.990009,33.423532,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>2440 Peach Orchard Rd</name>
       <description><![CDATA[<b>Address:</b> 2440 Peach Orchard Rd, Augusta, GA 30906<br/><b>Type:</b> For Sale<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Office<br/><b>Size:</b> 12,393 SF<br/><b>Price:</b> $389,000<br/><b>Agent:</b> Travis Reed, CCIM, Charlie Moye<br/><b>Listing:</b> <a href="https://meybohmcre.com/property-search?propertyId=1469501">https://meybohmcre.com/property-search?propertyId=1469501</a>]]></description>
       <styleUrl>#Meybohm</styleUrl>
@@ -9848,7 +9904,7 @@
     </Placemark>
     <Placemark>
       <name>2522-2524 Mike Padgett Hwy</name>
-      <description><![CDATA[<b>Address:</b> 2522-2524 Mike Padgett Hwy, Augusta, GA 30906<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Multifamily<br/><b>Price:</b> $200,000<br/><b>Agent:</b> Jonathan Aceves, CCIM, MBA, John Eckley, MBA, Civil Eng., Dustin Wright<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/2522-2524-mike-padgett-hwy">https://meybohmcre.com/property/2522-2524-mike-padgett-hwy</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 2522-2524 Mike Padgett Hwy, Augusta, GA 30906<br/><b>Type:</b> For Sale<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Multifamily<br/><b>Price:</b> $200,000<br/><b>Agent:</b> Jonathan Aceves, CCIM, MBA, John Eckley, MBA, Civil Eng., Dustin Wright<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/2522-2524-mike-padgett-hwy">https://meybohmcre.com/property/2522-2524-mike-padgett-hwy</a>]]></description>
       <styleUrl>#Meybohm</styleUrl>
       <Point>
         <coordinates>-82.00518699999999,33.426438,0</coordinates>
@@ -9952,7 +10008,7 @@
     </Placemark>
     <Placemark>
       <name>305 8th St</name>
-      <description><![CDATA[<b>Address:</b> 305 8th St, Augusta, GA 30901<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 23,664 SF<br/><b>Agent:</b> George Lyles, Dustin Wright, Jonathan Aceves, CCIM, MBA<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/305-8th-st">https://meybohmcre.com/property/305-8th-st</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 305 8th St, Augusta, GA 30901<br/><b>Type:</b> For Lease<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 23,664 SF<br/><b>Agent:</b> George Lyles, Dustin Wright, Jonathan Aceves, CCIM, MBA<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/305-8th-st">https://meybohmcre.com/property/305-8th-st</a>]]></description>
       <styleUrl>#Meybohm</styleUrl>
       <Point>
         <coordinates>-81.9663089,33.4741392,0</coordinates>
@@ -9972,6 +10028,14 @@
       <styleUrl>#Meybohm</styleUrl>
       <Point>
         <coordinates>-81.9663089,33.4741392,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3085 Parrish Road</name>
+      <description><![CDATA[<b>Address:</b> 3085 Parrish Road, Augusta, GA 30907<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Hospitality<br/><b>Size:</b> 4,144 SF<br/><b>Price:</b> $525,000<br/><b>Agent:</b> PJ Furno<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/3085-parrish-road">https://meybohmcre.com/property/3085-parrish-road</a>]]></description>
+      <styleUrl>#Meybohm</styleUrl>
+      <Point>
+        <coordinates>-82.0516105,33.518017,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -10431,6 +10495,14 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>4104 Colben Blvd, Suite E</name>
+      <description><![CDATA[<b>Address:</b> 4104 Colben Blvd, Suite E, Evans, GA 30809<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Industrial<br/><b>Size:</b> 1,364 SF<br/><b>Agent:</b> Charlie Moye<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/4104-colben-blvd-suite-e">https://meybohmcre.com/property/4104-colben-blvd-suite-e</a>]]></description>
+      <styleUrl>#Meybohm</styleUrl>
+      <Point>
+        <coordinates>-82.1158702,33.5378064,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>422 Town Park Blvd</name>
       <description><![CDATA[<b>Address:</b> 422 Town Park Blvd, Evans, GA 30809<br/><b>Type:</b> For Sale<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Multifamily<br/><b>Price:</b> $295,000<br/><b>Agent:</b> Jonathan Aceves, CCIM, MBA, John Eckley, MBA, Civil Eng., Dustin Wright<br/><b>Listing:</b> <a href="https://meybohmcre.com/property-search?propertyId=872419">https://meybohmcre.com/property-search?propertyId=872419</a>]]></description>
       <styleUrl>#Meybohm</styleUrl>
@@ -10532,6 +10604,14 @@
       <styleUrl>#Meybohm</styleUrl>
       <Point>
         <coordinates>-82.12799849999999,33.5384048,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>697 Industrial Park Dr</name>
+      <description><![CDATA[<b>Address:</b> 697 Industrial Park Dr, Evans, GA 30809<br/><b>Type:</b> For Sale / For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Industrial<br/><b>Size:</b> 19,500 SF<br/><b>Price:</b> $2,990,000<br/><b>Agent:</b> John Eckley, MBA, Civil Eng., Jonathan Aceves, CCIM, MBA<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/697-industrial-park-dr">https://meybohmcre.com/property/697-industrial-park-dr</a>]]></description>
+      <styleUrl>#Meybohm</styleUrl>
+      <Point>
+        <coordinates>-82.1209957,33.5496354,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -10744,7 +10824,7 @@
     </Placemark>
     <Placemark>
       <name>670 South Old Belair Road</name>
-      <description><![CDATA[<b>Address:</b> 670 South Old Belair Road, Grovetown, GA 30813<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Multifamily<br/><b>Price:</b> $350,000<br/><b>Agent:</b> Jonathan Aceves, CCIM, MBA, Dustin Wright, John Eckley, MBA, Civil Eng.<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/670-south-old-belair-road">https://meybohmcre.com/property/670-south-old-belair-road</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 670 South Old Belair Road, Grovetown, GA 30813<br/><b>Type:</b> For Sale / For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Multifamily<br/><b>Price:</b> $350,000<br/><b>Agent:</b> Jonathan Aceves, CCIM, MBA, Dustin Wright, John Eckley, MBA, Civil Eng.<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/670-south-old-belair-road">https://meybohmcre.com/property/670-south-old-belair-road</a>]]></description>
       <styleUrl>#Meybohm</styleUrl>
       <Point>
         <coordinates>-82.1379539,33.485023,0</coordinates>
