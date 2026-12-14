@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Augusta CSRA Commercial Listings</name>
-  <description>Updated December 07, 2026 | 1574 active listings across 4 companies</description>
+  <description>Updated December 14, 2026 | 1579 active listings across 4 companies</description>
   <Style id="Jordan_Trotter">
     <IconStyle>
       <color>ff0000ff</color>
@@ -48,7 +48,7 @@
     </BalloonStyle>
   </Style>
   <Folder>
-    <name>Jordan Trotter (1033)</name>
+    <name>Jordan Trotter (1034)</name>
     <open>0</open>
     <Placemark>
       <name>0 E Frontage Rd, Aiken, SC  29805</name>
@@ -1644,7 +1644,7 @@
     </Placemark>
     <Placemark>
       <name>203 Frazier Court, Augusta, GA  30909</name>
-      <description><![CDATA[<b>Address:</b> 203 Frazier Court, Augusta, GA  30909, Augusta, GA 30909<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Multifamily<br/><b>Size:</b> 7.78 Acres<br/><b>Agent:</b> Tripp Wilson<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/203-frazier-court-augusta-ga-30909/">http://www.jordantrotter.com/properties/203-frazier-court-augusta-ga-30909/</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 203 Frazier Court, Augusta, GA  30909, Augusta, GA 30909<br/><b>Type:</b> For Sale<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Multifamily<br/><b>Size:</b> 7.78 Acres<br/><b>Agent:</b> Tripp Wilson<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/203-frazier-court-augusta-ga-30909/">http://www.jordantrotter.com/properties/203-frazier-court-augusta-ga-30909/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-82.1045971,33.4817138,0</coordinates>
@@ -1796,7 +1796,7 @@
     </Placemark>
     <Placemark>
       <name>2061 Broad St, Augusta, GA  30904</name>
-      <description><![CDATA[<b>Address:</b> 2061 Broad St, Augusta, GA  30904, Augusta, GA 30904<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Flex Space<br/><b>Size:</b> 6,700 SF<br/><b>Agent:</b> Charlie Davis<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/2061-Broad-Street-Augusta-GA/">http://www.jordantrotter.com/properties/2061-Broad-Street-Augusta-GA/</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 2061 Broad St, Augusta, GA  30904, Augusta, GA 30904<br/><b>Type:</b> For Lease<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Flex Space<br/><b>Size:</b> 6,700 SF<br/><b>Agent:</b> Charlie Davis<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/2061-Broad-Street-Augusta-GA/">http://www.jordantrotter.com/properties/2061-Broad-Street-Augusta-GA/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-82.0020856,33.4876648,0</coordinates>
@@ -7643,6 +7643,14 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>450 West Martintown Road, North Augusta, SC  29841</name>
+      <description><![CDATA[<b>Address:</b> 450 West Martintown Road, North Augusta, SC  29841, North Augusta, SC 29841<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Office<br/><b>Size:</b> 1.55 Acres<br/><b>Agent:</b> Liam Welch<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/450-west-martintown-road-north-augusta-sale/">http://www.jordantrotter.com/properties/450-west-martintown-road-north-augusta-sale/</a>]]></description>
+      <styleUrl>#Jordan_Trotter</styleUrl>
+      <Point>
+        <coordinates>-81.974323,33.509545,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>505 Railroad Avenue, North Augusta, SC  29841</name>
       <description><![CDATA[<b>Address:</b> 505 Railroad Avenue, North Augusta, SC  29841, North Augusta, SC 29841<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Street Retail<br/><b>Size:</b> 5,139 SF<br/><b>Agent:</b> Liam Welch<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/505-railroad-avenue-north-augusta-sale/">http://www.jordantrotter.com/properties/505-railroad-avenue-north-augusta-sale/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
@@ -8316,7 +8324,7 @@
     </Placemark>
   </Folder>
   <Folder>
-    <name>Meybohm (380)</name>
+    <name>Meybohm (381)</name>
     <open>0</open>
     <Placemark>
       <name>00 Columbia Hwy</name>
@@ -8536,7 +8544,7 @@
     </Placemark>
     <Placemark>
       <name>132 Chesterfield Street South</name>
-      <description><![CDATA[<b>Address:</b> 132 Chesterfield Street South, Aiken, SC 29801<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Office<br/><b>Size:</b> 2,163 SF<br/><b>Price:</b> $749,900<br/><b>Agent:</b> Curt Hanna<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/132-chesterfield-street-south">https://meybohmcre.com/property/132-chesterfield-street-south</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 132 Chesterfield Street South, Aiken, SC 29801<br/><b>Type:</b> For Sale<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Office<br/><b>Size:</b> 2,163 SF<br/><b>Price:</b> $749,900<br/><b>Agent:</b> Curt Hanna<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/132-chesterfield-street-south">https://meybohmcre.com/property/132-chesterfield-street-south</a>]]></description>
       <styleUrl>#Meybohm</styleUrl>
       <Point>
         <coordinates>-81.7193921,33.55949,0</coordinates>
@@ -9184,7 +9192,7 @@
     </Placemark>
     <Placemark>
       <name>Oak Grove Rd</name>
-      <description><![CDATA[<b>Address:</b> Oak Grove Rd, Aiken, SC 29803<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Multifamily<br/><b>Agent:</b> Jonathan Aceves, CCIM, MBA, Jordan Collier, Brian Sweeting<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/oak-grove-rd">https://meybohmcre.com/property/oak-grove-rd</a>]]></description>
+      <description><![CDATA[<b>Address:</b> Oak Grove Rd, Aiken, SC 29803<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Multifamily<br/><b>Agent:</b> Jonathan Aceves, CCIM, MBA, Jordan Collier<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/oak-grove-rd">https://meybohmcre.com/property/oak-grove-rd</a>]]></description>
       <styleUrl>#Meybohm</styleUrl>
       <Point>
         <coordinates>-81.7081983,33.5119443,0</coordinates>
@@ -10244,6 +10252,14 @@
       <styleUrl>#Meybohm</styleUrl>
       <Point>
         <coordinates>-81.965784,33.343428,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>405 Telfair St</name>
+      <description><![CDATA[<b>Address:</b> 405 Telfair St, Augusta, GA 30901<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Office<br/><b>Size:</b> 1,562 SF<br/><b>Agent:</b> David Hogg<br/><b>Listing:</b> <a href="https://meybohmcre.com/property/405-telfair-st">https://meybohmcre.com/property/405-telfair-st</a>]]></description>
+      <styleUrl>#Meybohm</styleUrl>
+      <Point>
+        <coordinates>-81.9579926,33.4692326,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -11360,7 +11376,7 @@
     </Placemark>
   </Folder>
   <Folder>
-    <name>Sherman &amp; Hemstreet (139)</name>
+    <name>Sherman &amp; Hemstreet (142)</name>
     <open>0</open>
     <Placemark>
       <name>1640 Columbia Hwy N</name>
@@ -11388,7 +11404,7 @@
     </Placemark>
     <Placemark>
       <name>1002 Telfair St</name>
-      <description><![CDATA[<b>Address:</b> 1002 Telfair St, Augusta, GA 30901<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 23,638 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1526322-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1526322-sale</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 1002 Telfair St, Augusta, GA 30901<br/><b>Status:</b> Active<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 23,638 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1526322-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1526322-sale</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-81.9718966,33.472993,0</coordinates>
@@ -11396,7 +11412,7 @@
     </Placemark>
     <Placemark>
       <name>1002 Telfair St</name>
-      <description><![CDATA[<b>Address:</b> 1002 Telfair St, Augusta, GA 30901<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 12,348 - 23,638 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1526322-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1526322-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 1002 Telfair St, Augusta, GA 30901<br/><b>Status:</b> Active<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 12,348 - 23,638 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1526322-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1526322-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-81.9718966,33.472993,0</coordinates>
@@ -11532,7 +11548,7 @@
     </Placemark>
     <Placemark>
       <name>1749 Gordon Highway</name>
-      <description><![CDATA[<b>Address:</b> 1749 Gordon Highway, Augusta, GA 30904<br/><b>Status:</b> Active<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 4,405 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=349010-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=349010-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 1749 Gordon Highway, Augusta, GA 30904<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 4,405 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=349010-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=349010-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.02860199999999,33.443474,0</coordinates>
@@ -11548,7 +11564,7 @@
     </Placemark>
     <Placemark>
       <name>1768 Gordon Highway</name>
-      <description><![CDATA[<b>Address:</b> 1768 Gordon Highway, Augusta, GA 30904<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Street Retail<br/><b>Size:</b> 11,250 SF<br/><b>Agent:</b> Matt Aitken<br/><b>Phone:</b> 706.288.1079 x314<br/><b>Email:</b> maitken@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1713520-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1713520-sale</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 1768 Gordon Highway, Augusta, GA 30904<br/><b>Status:</b> Active<br/><b>Property Type:</b> Vehicle Related<br/><b>Size:</b> 11,250 SF<br/><b>Agent:</b> Matt Aitken<br/><b>Phone:</b> 706.288.1079 x314<br/><b>Email:</b> maitken@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1713520-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1713520-sale</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.0315416,33.4454384,0</coordinates>
@@ -11580,7 +11596,7 @@
     </Placemark>
     <Placemark>
       <name>2215 Tobacco Road</name>
-      <description><![CDATA[<b>Address:</b> 2215 Tobacco Road, Augusta, GA 30906<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Neighborhood Center<br/><b>Size:</b> 2,700 - 40,990 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1632921-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1632921-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 2215 Tobacco Road, Augusta, GA 30906<br/><b>Status:</b> Active<br/><b>Property Type:</b> Power Center<br/><b>Size:</b> 2,700 - 40,990 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1632921-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1632921-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.0326169,33.374735,0</coordinates>
@@ -11588,7 +11604,7 @@
     </Placemark>
     <Placemark>
       <name>2228 Rosier Rd</name>
-      <description><![CDATA[<b>Address:</b> 2228 Rosier Rd, Augusta, GA 30906<br/><b>Status:</b> Active<br/><b>Property Type:</b> Neighborhood Center<br/><b>Size:</b> 988 - 1,690 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1090257-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1090257-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 2228 Rosier Rd, Augusta, GA 30906<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Neighborhood Center<br/><b>Size:</b> 988 - 1,690 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1090257-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1090257-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.0466304,33.3981291,0</coordinates>
@@ -11620,7 +11636,7 @@
     </Placemark>
     <Placemark>
       <name>2318 Gordon Hwy</name>
-      <description><![CDATA[<b>Address:</b> 2318 Gordon Hwy, Augusta, GA 30909<br/><b>Status:</b> Active<br/><b>Property Type:</b> Industrial<br/><b>Size:</b> 4.48 Acres<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1720500-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1720500-sale</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 2318 Gordon Hwy, Augusta, GA 30909<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Industrial<br/><b>Size:</b> 4.48 Acres<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1720500-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1720500-sale</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.093378,33.443599,0</coordinates>
@@ -11628,7 +11644,7 @@
     </Placemark>
     <Placemark>
       <name>2323 Milledgeville Road</name>
-      <description><![CDATA[<b>Address:</b> 2323 Milledgeville Road, Augusta, GA 30904<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Medical<br/><b>Size:</b> 16,627 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=902652-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=902652-sale</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 2323 Milledgeville Road, Augusta, GA 30904<br/><b>Status:</b> Active<br/><b>Property Type:</b> Medical<br/><b>Size:</b> 16,627 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=902652-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=902652-sale</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.009288,33.4480159,0</coordinates>
@@ -11644,7 +11660,7 @@
     </Placemark>
     <Placemark>
       <name>2403 Milledgeville Rd</name>
-      <description><![CDATA[<b>Address:</b> 2403 Milledgeville Rd, Augusta, GA 30906<br/><b>Status:</b> Active<br/><b>Property Type:</b> Warehouse/Distribution<br/><b>Size:</b> 5,739 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1028042-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1028042-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 2403 Milledgeville Rd, Augusta, GA 30906<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Warehouse/Distribution<br/><b>Size:</b> 5,739 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1028042-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1028042-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.0118042,33.4471555,0</coordinates>
@@ -11708,7 +11724,7 @@
     </Placemark>
     <Placemark>
       <name>2658 Barton Chapel Rd</name>
-      <description><![CDATA[<b>Address:</b> 2658 Barton Chapel Rd, Augusta, GA 30906<br/><b>Status:</b> Active<br/><b>Property Type:</b> Strip Center<br/><b>Size:</b> 6,000 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1446538-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1446538-sale</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 2658 Barton Chapel Rd, Augusta, GA 30906<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Strip Center<br/><b>Size:</b> 6,000 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1446538-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1446538-sale</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.08120439999999,33.4218387,0</coordinates>
@@ -11724,7 +11740,7 @@
     </Placemark>
     <Placemark>
       <name>2755 Barton Chapel Road</name>
-      <description><![CDATA[<b>Address:</b> 2755 Barton Chapel Road, Augusta, GA 30906<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Medical<br/><b>Size:</b> 2,931 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1629387-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1629387-sale</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 2755 Barton Chapel Road, Augusta, GA 30906<br/><b>Status:</b> Active<br/><b>Property Type:</b> Medical<br/><b>Size:</b> 2,931 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1629387-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1629387-sale</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.0795692,33.4191747,0</coordinates>
@@ -11732,10 +11748,18 @@
     </Placemark>
     <Placemark>
       <name>2755 Barton Chapel Road</name>
-      <description><![CDATA[<b>Address:</b> 2755 Barton Chapel Road, Augusta, GA 30906<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Medical<br/><b>Size:</b> 2,931 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1629387-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1629387-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 2755 Barton Chapel Road, Augusta, GA 30906<br/><b>Status:</b> Active<br/><b>Property Type:</b> Medical<br/><b>Size:</b> 2,931 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1629387-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1629387-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.0795692,33.4191747,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>2820 Hillcreek Dr</name>
+      <description><![CDATA[<b>Address:</b> 2820 Hillcreek Dr, Augusta, GA 30909<br/><b>Status:</b> Active<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 1,500 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=204733-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=204733-lease</a>]]></description>
+      <styleUrl>#Sherman_and_Hemstreet</styleUrl>
+      <Point>
+        <coordinates>-82.09123900000002,33.4791422,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -11764,7 +11788,7 @@
     </Placemark>
     <Placemark>
       <name>3059 Deans Bridge Road</name>
-      <description><![CDATA[<b>Address:</b> 3059 Deans Bridge Road, Augusta, GA 30906<br/><b>Status:</b> Active<br/><b>Property Type:</b> Freestanding Building<br/><b>Size:</b> 3,240 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=566380-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=566380-sale</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 3059 Deans Bridge Road, Augusta, GA 30906<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Freestanding Building<br/><b>Size:</b> 3,240 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=566380-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=566380-sale</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.04886499999999,33.4282409,0</coordinates>
@@ -11772,7 +11796,7 @@
     </Placemark>
     <Placemark>
       <name>3059 Deans Bridge Road</name>
-      <description><![CDATA[<b>Address:</b> 3059 Deans Bridge Road, Augusta, GA 30906<br/><b>Status:</b> Active<br/><b>Property Type:</b> Freestanding Building<br/><b>Size:</b> 3,240 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=566380-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=566380-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 3059 Deans Bridge Road, Augusta, GA 30906<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Freestanding Building<br/><b>Size:</b> 3,240 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=566380-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=566380-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.04886499999999,33.4282409,0</coordinates>
@@ -11836,7 +11860,7 @@
     </Placemark>
     <Placemark>
       <name>3523 Walton Way Ext.</name>
-      <description><![CDATA[<b>Address:</b> 3523 Walton Way Ext., Augusta, GA 30909<br/><b>Status:</b> Active<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 2,000 - 4,500 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=256351-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=256351-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 3523 Walton Way Ext., Augusta, GA 30909<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 2,000 - 4,500 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=256351-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=256351-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.071961,33.4866873,0</coordinates>
@@ -11844,7 +11868,7 @@
     </Placemark>
     <Placemark>
       <name>3540 Wheeler Rd Suite 617</name>
-      <description><![CDATA[<b>Address:</b> 3540 Wheeler Rd Suite 617, Augusta, GA 30909<br/><b>Status:</b> Active<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 1,070 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1682281-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1682281-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 3540 Wheeler Rd Suite 617, Augusta, GA 30909<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 1,070 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1682281-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1682281-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.0784721,33.4842318,0</coordinates>
@@ -11956,7 +11980,15 @@
     </Placemark>
     <Placemark>
       <name>3827 Washington Road</name>
-      <description><![CDATA[<b>Address:</b> 3827 Washington Road, Augusta, GA 30907<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 0.9 Acres<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1405065-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1405065-sale</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 3827 Washington Road, Augusta, GA 30907<br/><b>Status:</b> Active<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 0.9 Acres<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1405065-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1405065-sale</a>]]></description>
+      <styleUrl>#Sherman_and_Hemstreet</styleUrl>
+      <Point>
+        <coordinates>-82.0896491,33.5126413,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3827 Washington Road</name>
+      <description><![CDATA[<b>Address:</b> 3827 Washington Road, Augusta, GA 30907<br/><b>Status:</b> Active<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 0.9 Acres<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1405065-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1405065-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.0896491,33.5126413,0</coordinates>
@@ -11996,7 +12028,7 @@
     </Placemark>
     <Placemark>
       <name>415 Laney Walker Boulevard Ext</name>
-      <description><![CDATA[<b>Address:</b> 415 Laney Walker Boulevard Ext, Augusta, GA 30901<br/><b>Status:</b> Active<br/><b>Property Type:</b> Industrial<br/><b>Size:</b> 17.14 Acres<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1265711-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1265711-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 415 Laney Walker Boulevard Ext, Augusta, GA 30901<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Industrial<br/><b>Size:</b> 17.14 Acres<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1265711-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1265711-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-81.9455799,33.4554444,0</coordinates>
@@ -12020,7 +12052,7 @@
     </Placemark>
     <Placemark>
       <name>429 Walker Street</name>
-      <description><![CDATA[<b>Address:</b> 429 Walker Street, Augusta, GA 30901<br/><b>Status:</b> Active<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 130 - 744 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=821036-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=821036-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 429 Walker Street, Augusta, GA 30901<br/><b>Status:</b> Active<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 130 - 256 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=821036-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=821036-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-81.9599381,33.4687452,0</coordinates>
@@ -12028,7 +12060,7 @@
     </Placemark>
     <Placemark>
       <name>4290 Belair Frontage Rd</name>
-      <description><![CDATA[<b>Address:</b> 4290 Belair Frontage Rd, Augusta, GA 30909<br/><b>Status:</b> Active<br/><b>Property Type:</b> Specialty Center<br/><b>Size:</b> 120 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=204592-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=204592-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 4290 Belair Frontage Rd, Augusta, GA 30909<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Specialty Center<br/><b>Size:</b> 120 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=204592-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=204592-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.1234606,33.4820685,0</coordinates>
@@ -12060,7 +12092,7 @@
     </Placemark>
     <Placemark>
       <name>525 Broad St</name>
-      <description><![CDATA[<b>Address:</b> 525 Broad St, Augusta, GA 30901<br/><b>Status:</b> Active<br/><b>Property Type:</b> Street Retail<br/><b>Size:</b> 4,494 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1415445-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1415445-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 525 Broad St, Augusta, GA 30901<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Street Retail<br/><b>Size:</b> 4,494 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1415445-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1415445-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-81.95963979999999,33.4736842,0</coordinates>
@@ -12068,7 +12100,7 @@
     </Placemark>
     <Placemark>
       <name>630 Ellis Street</name>
-      <description><![CDATA[<b>Address:</b> 630 Ellis Street, Augusta, GA 30901<br/><b>Status:</b> Active<br/><b>Property Type:</b> Executive Suites<br/><b>Size:</b> 75 - 2,451 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=364586-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=364586-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 630 Ellis Street, Augusta, GA 30901<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Executive Suites<br/><b>Size:</b> 75 - 2,451 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=364586-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=364586-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-81.9636988,33.4732546,0</coordinates>
@@ -12148,7 +12180,7 @@
     </Placemark>
     <Placemark>
       <name>3001 McCrary Ct</name>
-      <description><![CDATA[<b>Address:</b> 3001 McCrary Ct, Evans, GA 30809<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Flex Space<br/><b>Size:</b> 2,000 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1676726-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1676726-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 3001 McCrary Ct, Evans, GA 30809<br/><b>Status:</b> Active<br/><b>Property Type:</b> Flex Space<br/><b>Size:</b> 2,000 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1676726-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1676726-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.1604849,33.5593454,0</coordinates>
@@ -12227,6 +12259,14 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>5116 Pierce Court</name>
+      <description><![CDATA[<b>Address:</b> 5116 Pierce Court, Evans, GA 30809<br/><b>Status:</b> Active<br/><b>Property Type:</b> Flex Space<br/><b>Size:</b> 2,000 - 4,000 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1715953-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1715953-lease</a>]]></description>
+      <styleUrl>#Sherman_and_Hemstreet</styleUrl>
+      <Point>
+        <coordinates>-82.1198265,33.5510142,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>5448 Washington Road</name>
       <description><![CDATA[<b>Address:</b> 5448 Washington Road, Evans, GA 30809<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 5.42 Acres<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1602854-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1602854-sale</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
@@ -12268,7 +12308,7 @@
     </Placemark>
     <Placemark>
       <name>5025 Parham Rd</name>
-      <description><![CDATA[<b>Address:</b> 5025 Parham Rd, Grovetown, GA 30813<br/><b>Status:</b> Active<br/><b>Property Type:</b> Executive Suites<br/><b>Size:</b> 200 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1618959-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1618959-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 5025 Parham Rd, Grovetown, GA 30813<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Executive Suites<br/><b>Size:</b> 200 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1618959-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1618959-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.1925006,33.4289705,0</coordinates>
@@ -12284,7 +12324,7 @@
     </Placemark>
     <Placemark>
       <name>5149 Columbia Road</name>
-      <description><![CDATA[<b>Address:</b> 5149 Columbia Road, Grovetown, GA 30813<br/><b>Status:</b> Active<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 2.5 Acres<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1683068-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1683068-sale</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 5149 Columbia Road, Grovetown, GA 30813<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 2.5 Acres<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1683068-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1683068-sale</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.1994043,33.5079719,0</coordinates>
@@ -12364,7 +12404,7 @@
     </Placemark>
     <Placemark>
       <name>3506 Professional Circle</name>
-      <description><![CDATA[<b>Address:</b> 3506 Professional Circle, Martinez, GA 30907<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 1,400 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=235407-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=235407-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 3506 Professional Circle, Martinez, GA 30907<br/><b>Status:</b> Active<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 1,400 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=235407-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=235407-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.0752592,33.5329212,0</coordinates>
@@ -12372,7 +12412,7 @@
     </Placemark>
     <Placemark>
       <name>3550 River Watch Pkwy</name>
-      <description><![CDATA[<b>Address:</b> 3550 River Watch Pkwy, Martinez, GA 30907<br/><b>Status:</b> Active<br/><b>Property Type:</b> Street Retail<br/><b>Size:</b> 1,100 - 5,800 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1676916-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1676916-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 3550 River Watch Pkwy, Martinez, GA 30907<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Street Retail<br/><b>Size:</b> 1,100 - 5,800 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1676916-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1676916-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.07892079999999,33.5184661,0</coordinates>
@@ -12404,7 +12444,7 @@
     </Placemark>
     <Placemark>
       <name>4416 Columbia Road</name>
-      <description><![CDATA[<b>Address:</b> 4416 Columbia Road, Martinez, GA 30907<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 1,200 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=766783-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=766783-lease</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 4416 Columbia Road, Martinez, GA 30907<br/><b>Status:</b> Active<br/><b>Property Type:</b> Office Building<br/><b>Size:</b> 1,200 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=766783-lease">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=766783-lease</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-82.13288229999999,33.507186,0</coordinates>
@@ -12444,7 +12484,7 @@
     </Placemark>
     <Placemark>
       <name>340 Edgefield Rd</name>
-      <description><![CDATA[<b>Address:</b> 340 Edgefield Rd, North Augusta, SC 29841<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Restaurant<br/><b>Size:</b> 3,706 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1456480-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1456480-sale</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 340 Edgefield Rd, North Augusta, SC 29841<br/><b>Status:</b> Active<br/><b>Property Type:</b> Restaurant<br/><b>Size:</b> 3,706 SF<br/><b>Agent:</b> Joe Edge, SIOR, CCIM<br/><b>Phone:</b> 706.288.1077<br/><b>Email:</b> jedge@shermanandhemstreet.com<br/><b>Listing:</b> <a href="https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1456480-sale">https://www.shermanandhemstreet.com/property-search/commercial-property-search/commercial-property-details/?propertyId=1456480-sale</a>]]></description>
       <styleUrl>#Sherman_and_Hemstreet</styleUrl>
       <Point>
         <coordinates>-81.9456196,33.5313014,0</coordinates>
