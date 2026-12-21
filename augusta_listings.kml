@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Augusta CSRA Commercial Listings</name>
-  <description>Updated December 14, 2026 | 1579 active listings across 4 companies</description>
+  <description>Updated December 21, 2026 | 1579 active listings across 4 companies</description>
   <Style id="Jordan_Trotter">
     <IconStyle>
       <color>ff0000ff</color>
@@ -804,7 +804,7 @@
     </Placemark>
     <Placemark>
       <name>1102 Trust Avenue, Augusta, GA  30909</name>
-      <description><![CDATA[<b>Address:</b> 1102 Trust Avenue, Augusta, GA  30909, Augusta, GA 30909<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 2.58 Acres<br/><b>Agent:</b> Mason Whatley<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/1102-Trust-Avenue-Augusta-GA/">http://www.jordantrotter.com/properties/1102-Trust-Avenue-Augusta-GA/</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 1102 Trust Avenue, Augusta, GA  30909, Augusta, GA 30909<br/><b>Type:</b> For Sale<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 2.58 Acres<br/><b>Agent:</b> Mason Whatley<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/1102-Trust-Avenue-Augusta-GA/">http://www.jordantrotter.com/properties/1102-Trust-Avenue-Augusta-GA/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-82.07583919999999,33.4856153,0</coordinates>
@@ -812,7 +812,7 @@
     </Placemark>
     <Placemark>
       <name>1102 Trust Avenue, Augusta, GA  30909</name>
-      <description><![CDATA[<b>Address:</b> 1102 Trust Avenue, Augusta, GA  30909, Augusta, GA 30909<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 1.15 Acres<br/><b>Agent:</b> Mason Whatley<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/1102-trust-avenue-augusta-lease/">http://www.jordantrotter.com/properties/1102-trust-avenue-augusta-lease/</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 1102 Trust Avenue, Augusta, GA  30909, Augusta, GA 30909<br/><b>Type:</b> For Lease<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Retail<br/><b>Size:</b> 1.15 Acres<br/><b>Agent:</b> Mason Whatley<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/1102-trust-avenue-augusta-lease/">http://www.jordantrotter.com/properties/1102-trust-avenue-augusta-lease/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-82.07583919999999,33.4856153,0</coordinates>
@@ -1924,7 +1924,7 @@
     </Placemark>
     <Placemark>
       <name>213 Norton Road, Augusta, GA  30906</name>
-      <description><![CDATA[<b>Address:</b> 213 Norton Road, Augusta, GA  30906, Augusta, GA 30906<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Warehouse/Distribution<br/><b>Size:</b> 6,400 SF<br/><b>Agent:</b> Robert McCrary<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/213-norton-road-augusta-lease/">http://www.jordantrotter.com/properties/213-norton-road-augusta-lease/</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 213 Norton Road, Augusta, GA  30906, Augusta, GA 30906<br/><b>Type:</b> For Lease<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Warehouse/Distribution<br/><b>Size:</b> 6,400 SF<br/><b>Agent:</b> Robert McCrary<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/213-norton-road-augusta-lease/">http://www.jordantrotter.com/properties/213-norton-road-augusta-lease/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-81.9974156,33.4311637,0</coordinates>
@@ -2796,7 +2796,7 @@
     </Placemark>
     <Placemark>
       <name>3318 Deans Bridge Rd, Augusta, GA  30906</name>
-      <description><![CDATA[<b>Address:</b> 3318 Deans Bridge Rd, Augusta, GA  30906, Augusta, GA 30906<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Freestanding Building<br/><b>Size:</b> 6,000 SF<br/><b>Agent:</b> Robert McCrary<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/3318-deans-bridge-rd-augusta-lease/">http://www.jordantrotter.com/properties/3318-deans-bridge-rd-augusta-lease/</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 3318 Deans Bridge Rd, Augusta, GA  30906, Augusta, GA 30906<br/><b>Type:</b> For Lease<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Freestanding Building<br/><b>Size:</b> 6,000 SF<br/><b>Agent:</b> Robert McCrary<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/3318-deans-bridge-rd-augusta-lease/">http://www.jordantrotter.com/properties/3318-deans-bridge-rd-augusta-lease/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-82.074074,33.419352,0</coordinates>
@@ -2804,7 +2804,7 @@
     </Placemark>
     <Placemark>
       <name>3318 Deans Bridge Rd, Augusta, GA  30906</name>
-      <description><![CDATA[<b>Address:</b> 3318 Deans Bridge Rd, Augusta, GA  30906, Augusta, GA 30906<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Freestanding Building<br/><b>Size:</b> 6,000 SF<br/><b>Agent:</b> Robert McCrary<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/3318-deans-bridge-rd-augusta-sale/">http://www.jordantrotter.com/properties/3318-deans-bridge-rd-augusta-sale/</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 3318 Deans Bridge Rd, Augusta, GA  30906, Augusta, GA 30906<br/><b>Type:</b> For Sale<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Freestanding Building<br/><b>Size:</b> 6,000 SF<br/><b>Agent:</b> Robert McCrary<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/3318-deans-bridge-rd-augusta-sale/">http://www.jordantrotter.com/properties/3318-deans-bridge-rd-augusta-sale/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-82.074074,33.419352,0</coordinates>
@@ -4684,7 +4684,7 @@
     </Placemark>
     <Placemark>
       <name>17 Rabbit Trail, Edgefield, SC  29824</name>
-      <description><![CDATA[<b>Address:</b> 17 Rabbit Trail, Edgefield, SC  29824, Edgefield, SC 29824<br/><b>Type:</b> For Sale<br/><b>Status:</b> Active<br/><b>Property Type:</b> Industrial<br/><b>Size:</b> 2.83 Acres<br/><b>Agent:</b> Wil Kacos<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/17-rabbit-trail-edgefield-sc/">http://www.jordantrotter.com/properties/17-rabbit-trail-edgefield-sc/</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 17 Rabbit Trail, Edgefield, SC  29824, Edgefield, SC 29824<br/><b>Type:</b> For Sale<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Industrial<br/><b>Size:</b> 2.83 Acres<br/><b>Agent:</b> Wil Kacos<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/17-rabbit-trail-edgefield-sc/">http://www.jordantrotter.com/properties/17-rabbit-trail-edgefield-sc/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-81.91621049999999,33.7768367,0</coordinates>
@@ -5916,7 +5916,7 @@
     </Placemark>
     <Placemark>
       <name>501 Oxbow Dr, Grovetown, GA  30813</name>
-      <description><![CDATA[<b>Address:</b> 501 Oxbow Dr, Grovetown, GA  30813, Grovetown, GA 30813<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Strip Center<br/><b>Size:</b> 1,000 - 9,000 SF<br/><b>Agent:</b> Charlie Davis<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/501-Oxbow-Drive-Grovetown-GA/">http://www.jordantrotter.com/properties/501-Oxbow-Drive-Grovetown-GA/</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 501 Oxbow Dr, Grovetown, GA  30813, Grovetown, GA 30813<br/><b>Type:</b> For Lease<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Strip Center<br/><b>Size:</b> 1,000 - 9,000 SF<br/><b>Agent:</b> Charlie Davis<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/501-Oxbow-Drive-Grovetown-GA/">http://www.jordantrotter.com/properties/501-Oxbow-Drive-Grovetown-GA/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-82.2180393,33.5113848,0</coordinates>
@@ -6116,7 +6116,7 @@
     </Placemark>
     <Placemark>
       <name>701 Devika Dr, Grovetown, GA  30813</name>
-      <description><![CDATA[<b>Address:</b> 701 Devika Dr, Grovetown, GA  30813, Grovetown, GA 30813<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Street Retail<br/><b>Size:</b> 1,500 SF<br/><b>Agent:</b> Charlie Davis<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/701-Devika-Drive-Grovetown-GA/">http://www.jordantrotter.com/properties/701-Devika-Drive-Grovetown-GA/</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 701 Devika Dr, Grovetown, GA  30813, Grovetown, GA 30813<br/><b>Type:</b> For Lease<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Street Retail<br/><b>Size:</b> 1,500 SF<br/><b>Agent:</b> Charlie Davis<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/701-Devika-Drive-Grovetown-GA/">http://www.jordantrotter.com/properties/701-Devika-Drive-Grovetown-GA/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-82.2197431,33.5113887,0</coordinates>
@@ -7884,7 +7884,7 @@
     </Placemark>
     <Placemark>
       <name>1848 Northside Dr East, Statesboro, GA  30458</name>
-      <description><![CDATA[<b>Address:</b> 1848 Northside Dr East, Statesboro, GA  30458, Statesboro, GA 30458<br/><b>Type:</b> For Lease<br/><b>Status:</b> Active<br/><b>Property Type:</b> Neighborhood Center<br/><b>Size:</b> 15,124 SF<br/><b>Agent:</b> Liam Welch<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/1848-Northside-Drive-East-Statesboro-GA/">http://www.jordantrotter.com/properties/1848-Northside-Drive-East-Statesboro-GA/</a>]]></description>
+      <description><![CDATA[<b>Address:</b> 1848 Northside Dr East, Statesboro, GA  30458, Statesboro, GA 30458<br/><b>Type:</b> For Lease<br/><b>Status:</b> inactive<br/><b>Property Type:</b> Neighborhood Center<br/><b>Size:</b> 15,124 SF<br/><b>Agent:</b> Liam Welch<br/><b>Listing:</b> <a href="http://www.jordantrotter.com/properties/1848-Northside-Drive-East-Statesboro-GA/">http://www.jordantrotter.com/properties/1848-Northside-Drive-East-Statesboro-GA/</a>]]></description>
       <styleUrl>#Jordan_Trotter</styleUrl>
       <Point>
         <coordinates>-81.7755059,32.455546,0</coordinates>
